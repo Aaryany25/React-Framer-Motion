@@ -6,22 +6,24 @@ function Varirnts() {
   // creating a varients 
   const varient = {
     visible:{opacity:1,x:500},
-    invisible:{opacity:0,x:0}
+    hidden:{opacity:0,x:0}
   }
   //Varients are used when we have to animation multiple things with same animation
 
   return (
     <div>
       <motion.div 
-initial={varient.invisible}
-animate={varient.visible}
+      variants={varient}
+initial="hidden"
+animate="visible"
      transition={{duration:3,delay:2}} 
      className="w-60 h-60 bg-amber-500 rounded-2xl p-2">
     
     </motion.div>
     <motion.div 
-initial={varient.invisible}
-animate={varient.visible}
+    variants={varient}
+initial="hidden"
+animate="visible"
      transition={{duration:3,delay:2}} 
      className="w-60 h-60 bg-red-500 rounded-2xl p-2 mt-2">
     
